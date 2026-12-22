@@ -1,0 +1,20 @@
+ONNX Model Path     : models/onnx/patchtst_fm_static.onnx
+Execution Provider  : ['CPUExecutionProvider']
+Input Name          : past_values
+Input Shape         : [1, 256]
+Input Type          : tensor(float)
+Output Name         : prediction
+Output Shape        : [1, 1, 1, 1]
+Output Type         : tensor(float)
+Context Length      : 256
+Prediction Length   : 1
+Quantile            : 0.5
+Mean output (rand)  : 0.264681
+Constant ones out   : 1.357269
+Constant zeros out  : 0.357269
+Trend output        : 1.603538
+10-Run Mean Latency : 101.78 ms
+NaN count           : 0
+Inf count           : 0
+Repeated 10/10      : SUCCESS
+GATE 3 STATUS       : PASS

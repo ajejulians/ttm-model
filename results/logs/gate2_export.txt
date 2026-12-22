@@ -1,0 +1,15 @@
+PyTorch version     : 2.14.0+cpu
+ONNX version        : 1.23.0
+Opset version       : 18
+Input names         : ['past_values']
+Input shape         : [1, 256]
+Output names        : ['prediction']
+Output shape        : [1, 1, 1, 1]
+Export duration     : 7.79 s
+ONNX file path      : models/onnx/patchtst_fm_static.onnx
+ONNX file size      : 368.79 MB (386703558 bytes)
+Warnings            : TracerWarning for dynamic shapes constantized for static export (expected)
+Errors              : None
+Unsupported ops     : aten::nanmean (handled via safe_nanmean), aten::asinh/sinh (handled via symbolic registration)
+onnx.checker status : PASS
+GATE 2 STATUS       : PASS

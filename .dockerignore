@@ -1,0 +1,9 @@
+.venv/
+data/
+models/
+results/
+Hasil_Pengujian_PatchTST_FM_ONNX.zip
+**/__pycache__/
+**/*.pyc
+.git/
+.commandcode/

@@ -1,0 +1,19 @@
+Model ID          : ibm-granite/granite-timeseries-patchtst-fm-r1
+Input shape       : [1, 256]
+Output shape      : [1, 1, 1, 1]
+dtype             : torch.float32
+Device            : cpu
+Context length    : 256
+Prediction length : 1
+Quantile          : 0.5
+Mean output (rand): 0.430182
+Min output (rand) : 0.430182
+Max output (rand) : 0.430182
+Constant ones out : 1.357269
+Constant zeros out: 0.357269
+Trend output      : 1.603538
+10-Run Mean Latency : 386.98 ms
+NaN count         : 0
+Inf count         : 0
+Repeated 10/10    : SUCCESS
+GATE 1 STATUS     : PASS

@@ -1,0 +1,11 @@
+# Taste
+- Communicates in Indonesian (Bahasa Indonesia); expect prompts and respond accordingly. Confidence: 0.7
+- Wants deliverables/task reports produced as Markdown. Confidence: 0.6
+- Wants claims and reported numbers verified against the actual source artifacts (data files, scripts, system info) before being accepted, and expects discrepancies with the draft to be surfaced explicitly and the true values reported instead. Confidence: 0.55
+- Expects reproducible data/experiment provenance to be captured in a written log — download/run date and time, tool and library versions (e.g. yfinance, pandas, Python), exact parameters used, and SHA-256 checksums of each produced file — explicitly to serve as a substitute for Git history in projects that don't use version control. Confidence: 0.75
+- Prefers adapting/reusing code that already works in the repo rather than writing a new implementation from scratch. Confidence: 0.55
+- Prefers exact environment pinning: freeze the working environment into a lock file (e.g. `pip freeze > requirements.lock`) and install from it, so package versions are frozen and reproducible. Confidence: 0.6
+- On Windows, prefers Command Prompt (cmd.exe) over PowerShell, because PowerShell writes files with an encoding that can cause problems in produced artifacts. Confidence: 0.85
+- Wants Docker builds to be self-verifying: include `pip check` in the Dockerfile so the build itself proves there are no dependency conflicts, and avoid installing with `--no-deps` (`--extra-index-url` for CPU wheels is fine). Confidence: 0.6
+- Uses deliberately distinct artifact names (e.g. a new image tag) to avoid confusing them with older/other artifacts. Confidence: 0.5
+- After a Docker task is finished, wants runtime resources brought down / the environment left clean (e.g. `docker compose down` once work is done), rather than leaving idle containers/services running. Confidence: 0.5

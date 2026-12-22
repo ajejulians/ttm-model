@@ -1,0 +1,17 @@
+Technical Feasibility Environment Record
+=======================================
+OS             : Windows-11-10.0.26200-SP0
+Machine        : AMD64
+Processor      : AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD
+CPU Cores      : 6 physical, 12 logical
+RAM Total      : 15.41 GB
+RAM Available  : 1.88 GB
+GPU Available  : False (Count: 0)
+Python         : 3.12.0
+PyTorch        : 2.14.0+cpu
+Transformers   : 5.17.0
+ONNX           : 1.23.0
+ONNX Runtime   : 1.30.0
+NumPy          : 2.5.3
+Pandas         : 3.0.6
+TSFM           : 0.3.9
